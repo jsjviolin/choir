@@ -4,6 +4,7 @@
 {
 const SHEET = "1MauO9lEXIWCzwUv2yOGb_dOG0r_5a9zIBRDdvN5eem0";
 const YEAR = 2027;
+const UPDATED = "2026. 12. 29"; // 예비 자료 날짜
 const csvURL = gid => `https://docs.google.com/spreadsheets/d/${SHEET}/pub?gid=${gid}&single=true&output=csv`;
 const PARTS = [["S","소프라노","Soprano"],["A","알토","Alto"],["T","테너","Tenor"],["B","베이스","Bass"]];
 const BOOK = /성가/;
@@ -66,9 +67,10 @@ function body(s){
   h+=`<p class="label">악보 <span class="mute">Score</span></p>`;
   if(s.score.length) h+=`<div class="row">${s.score.map(l=>btn(l,"go","무료 다운로드")).join("")}</div>`;
   if(s.enc.length) h+=`<div class="row">${s.enc.map((e,i)=>`<button class="btn go" type="button" data-enc="${esc(s.date)}" data-i="${i}">${esc(e.label||"악보 보기")}<small>대원 전용</small></button>`).join("")}</div>`;
-  if(!s.score.length&&!s.enc.length) h+=`<p class="book">${s.book?esc(s.book)+" · ":""}악보 준비 중</p>`;
-  else if(s.book) h+=`<p class="book mute">${esc(s.book)}</p>`;
-  if(s.check) h+=`<p class="note">이 영상은 우리 악보와 편곡이 다를 수 있습니다.</p>`;
+  if(!s.score.length&&!s.enc.length) h+=`<div class="row"><span class="btn off">악보<small>준비 중</small></span></div>`;
+  if(s.book) h+=`<p class="book mute">${esc(s.book)}</p>`;
+  const vids=PARTS.some(([k])=>s.parts[k].length)||s.full.length;
+  if(s.check&&vids) h+=`<p class="note">영상 편곡이 우리 악보와 다를 수 있어요.</p>`;
   return h;
 }
 const head=s=>`<span class="date">${esc(s.date)}</span><span class="season">${esc(s.season)}</span>
@@ -120,7 +122,7 @@ load().then(({songs,src})=>{
     };
     mEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cur=+b.dataset.m;draw()}});
     draw();
-    document.getElementById("upd").textContent=src==="시트"?"구글 시트에서 불러옴":"예비 자료로 표시 중";
+    if(src!=="시트")document.getElementById("upd").textContent=`업데이트 ${UPDATED}`;
   }).catch(()=>{document.getElementById("now").innerHTML=`<p class="card">곡 목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p>`});
   
   }

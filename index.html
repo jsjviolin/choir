@@ -36,19 +36,21 @@ h2 .en{font:600 .72em "Cormorant Garamond",serif;color:var(--mute);margin-left:8
 .btn small{display:block;font-weight:500;font-size:.72em;color:var(--mute)}
 .btn.go{background:var(--ink);color:#fff;border-color:var(--ink)}
 .btn.go small{color:#d9d9e6}
-.btn.off{border-style:dashed;border-color:#b9b4ae;color:#8a8794;font-weight:500}
+.btn.off{border-style:dashed;border-color:#b9b4ae;color:var(--ink)}
+.btn.off small{color:var(--mute)}
 .btn:focus-visible,#size:focus-visible,.chip:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
 .row{display:flex;flex-wrap:wrap;gap:8px}.row .btn{flex:1 1 140px}
 .note{margin:12px 0 0;font-size:.82em;color:var(--mute);background:var(--soft);border-radius:10px;padding:8px 12px}
 .book{margin:0;font-size:.9em}
-.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;position:sticky;top:0;background:var(--bg);z-index:2}
+.nw{white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:2px 0 12px}
 .chip{flex:none;font:inherit;font-size:.82em;font-weight:500;min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
 .chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
 details.card>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:center}
 details.card>summary::-webkit-details-marker{display:none}
 details.card>summary .t{flex:1}
 details.card>summary .t .title{font-size:1.05em;margin:2px 0 0}
-details.card>summary::after{content:"열기";font-size:.75em;font-weight:500;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:4px 10px;flex:none}
+details.card>summary::after{content:"열기";font-size:.85em;font-weight:500;color:var(--ink);border:1.5px solid var(--ink);border-radius:8px;padding:4px 10px;flex:none}
 details.card[open]>summary::after{content:"닫기"}
 .past{opacity:.72}
 .lock{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
@@ -62,7 +64,7 @@ footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--line);colo
 <header><div class="wrap">
   <div>
     <h1>로즐린 글로리아 찬양대<small>Roslyn Gloria Choir</small></h1>
-    <p class="by">로즐린한인교회 · 지휘자 진요셉</p>
+    <p class="by"><span class="nw">로즐린한인교회</span> · <span class="nw">지휘자 진요셉</span></p>
   </div>
   <button id="size" type="button" aria-pressed="false">글씨 크게</button>
 </div></header>
