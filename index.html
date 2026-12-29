@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>로즐린 글로리아 찬양대 · Roslyn Gloria Choir</title>
+<meta name="claude:search" content="찬양대 대원용 연습 페이지. 2027년 주일 합창곡 목록과 곡마다 소프라노·알토·테너·베이스 파트별 연습 영상 링크, 무료 악보 다운로드 링크를 보여 줍니다. 밝은 바탕에 큰 글씨, 월별 버튼으로 곡을 찾습니다. Choir practice hub, anthem schedule, SATB part videos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Noto+Serif+KR:wght@600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f4f0;--paper:#fff;--ink:#22243a;--mute:#5d6078;--line:#e3ddd6;--berry:#a92e2b;--soft:#f3e7dc;--fs:19px}
+html.big{--fs:23px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.6 "Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:break-word}
+a{color:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 18px}
+header{background:var(--paper);border-bottom:1px solid var(--line);padding:22px 0 18px}
+header .wrap{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+h1{margin:0;font:700 1.35em/1.25 "Noto Serif KR",serif}
+h1 small{display:block;font:600 .62em/1.3 "Cormorant Garamond",serif;letter-spacing:.04em;color:var(--mute);margin-top:4px}
+.by{margin:6px 0 0;color:var(--mute);font-size:.82em}
+#size{flex:none;font:inherit;font-size:.8em;font-weight:500;padding:10px 14px;border:1.5px solid var(--ink);border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer;min-height:48px}
+h2{font:700 1.15em/1.3 "Noto Serif KR",serif;margin:34px 0 12px}
+h2 .en{font:600 .72em "Cormorant Garamond",serif;color:var(--mute);margin-left:8px;letter-spacing:.03em}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}
+.card.now{border:2px solid var(--berry);box-shadow:0 6px 20px rgba(169,46,43,.08)}
+.date{font-weight:700;color:var(--berry);font-size:.92em}
+.season{color:var(--mute);font-size:.85em;margin-left:6px}
+.title{font:700 1.25em/1.3 "Noto Serif KR",serif;margin:6px 0 2px}
+.comp{color:var(--mute);font-size:.88em;margin:0}
+.label{font-weight:700;font-size:.86em;margin:16px 0 8px}
+.parts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.btn{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:56px;padding:8px 10px;border-radius:12px;text-decoration:none;font-weight:700;font-size:.95em;border:1.5px solid var(--ink);background:var(--paper);line-height:1.25}
+.btn small{display:block;font-weight:500;font-size:.72em;color:var(--mute)}
+.btn.go{background:var(--ink);color:#fff;border-color:var(--ink)}
+.btn.go small{color:#d9d9e6}
+.btn.off{border-style:dashed;border-color:#b9b4ae;color:#8a8794;font-weight:500}
+.btn:focus-visible,#size:focus-visible,.chip:focus-visible{outline:3px solid var(--berry);outline-offset:2px}
+.row{display:flex;flex-wrap:wrap;gap:8px}.row .btn{flex:1 1 140px}
+.note{margin:12px 0 0;font-size:.82em;color:var(--mute);background:var(--soft);border-radius:10px;padding:8px 12px}
+.book{margin:0;font-size:.9em}
+.chips{display:flex;gap:6px;overflow-x:auto;padding:2px 0 10px;position:sticky;top:0;background:var(--bg);z-index:2}
+.chip{flex:none;font:inherit;font-size:.82em;font-weight:500;min-height:44px;padding:6px 14px;border-radius:999px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+details.card>summary{list-style:none;cursor:pointer;display:flex;gap:10px;align-items:center}
+details.card>summary::-webkit-details-marker{display:none}
+details.card>summary .t{flex:1}
+details.card>summary .t .title{font-size:1.05em;margin:2px 0 0}
+details.card>summary::after{content:"열기";font-size:.75em;font-weight:500;color:var(--mute);border:1px solid var(--line);border-radius:8px;padding:4px 10px;flex:none}
+details.card[open]>summary::after{content:"닫기"}
+.past{opacity:.72}
+.lock{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:8px}
+.lock input{font:inherit;font-size:1em;width:7.5em;min-height:56px;padding:8px 12px;border:1.5px solid var(--ink);border-radius:12px;letter-spacing:.2em;text-align:center}
+.lock .btn{flex:1 1 100%}
+.lock .msg{flex-basis:100%;font-size:.82em;color:var(--berry);margin:0}
+footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--mute);font-size:.8em}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div>
+    <h1>로즐린 글로리아 찬양대<small>Roslyn Gloria Choir</small></h1>
+    <p class="by">로즐린한인교회 · 지휘자 진요셉</p>
+  </div>
+  <button id="size" type="button" aria-pressed="false">글씨 크게</button>
+</div></header>
+
+<main class="wrap">
+  <h2>이번 주일 찬양<span class="en">This Sunday</span></h2>
+  <div id="now"></div>
+
+  <h2>2027 합창곡<span class="en">2027 Anthems</span></h2>
+  <div class="chips" id="months" role="group" aria-label="월 선택"></div>
+  <div id="list"></div>
+</main>
+
+<footer><div class="wrap">
+  <p>연습 영상은 유튜브 링크입니다. 우리 악보와 편곡이 다를 수 있으니 악보를 기준으로 연습해 주세요.<br>Practice videos link to YouTube; follow our score where they differ.</p>
+  <p id="upd"></p>
+  <p><button id="logout" class="chip" type="button" hidden>이 기기에서 악보 비밀번호 지우기</button></p>
+</div></footer>
+
+<script src="app.js"></script>
+</body>
+</html>

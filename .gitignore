@@ -1,0 +1,7 @@
+# 원본 악보는 절대 올리지 않습니다
+*.pdf
+*.jpg
+*.jpeg
+*.png
+*.heic
+!favicon.png

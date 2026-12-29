@@ -1,0 +1,606 @@
+{
+"note": "시트 연결이 안 될 때 쓰는 예비 자료 (2026-12-29 기준)",
+"songs": [
+[
+"날짜",
+"교회력·절기",
+"곡명",
+"작곡·편곡",
+"악보 출처"
+],
+[
+"1/3",
+"신년주일",
+"신의 영광",
+"L. v. Beethoven",
+"교회성가 2-8"
+],
+[
+"1/10",
+"주현절 후 1 (주님 세례주일)",
+"만백성아 손벽을 쳐라",
+"Cameron Edwards",
+"교회성가 2-3"
+],
+[
+"1/17",
+"주현절 후 2",
+"주 안에 있는 나에게",
+"arr. 김주열",
+"와이즈 성가 6집"
+],
+[
+"1/24",
+"주현절 후 3",
+"주는 지혜 참사랑",
+"arr. Dale W. Barker",
+"교회성가 2-2"
+],
+[
+"1/31",
+"주현절 후 4",
+"주 이름을 찬양해",
+"arr. E. S. Kelley",
+"교회성가 2-1"
+],
+[
+"2/7",
+"산상변모주일",
+"주님 뜻대로 살기로 했네",
+"R. Kevin Boesiger",
+"쉬운성가 (김은실 역)"
+],
+[
+"2/14",
+"사순절 1",
+"사슴이 시냇물 사모함같이",
+"Vincent Novello",
+"교회성가 2-7"
+],
+[
+"2/21",
+"사순절 2",
+"나 겸손히",
+"",
+"중앙성가 26 p.183"
+],
+[
+"2/28",
+"사순절 3",
+"하늘의 아버지",
+"G. F. Handel",
+"교회성가 2-9"
+],
+[
+"3/7",
+"사순절 4",
+"Even When He Is Silent",
+"Kim André Arnesen",
+""
+],
+[
+"3/14",
+"사순절 5",
+"주의 기도",
+"A. H. Malotte",
+""
+],
+[
+"3/21",
+"종려주일",
+"All Glory, Laud and Honor",
+"Melchior Teschner",
+"CPDL"
+],
+[
+"3/28",
+"부활절",
+"할렐루야 (Messiah)",
+"G. F. Handel",
+"CPDL"
+],
+[
+"4/4",
+"부활절 2",
+"살아계신 주",
+"",
+""
+],
+[
+"4/11",
+"부활절 3",
+"주 하나님 지으신 모든 세계",
+"",
+""
+],
+[
+"4/18",
+"부활절 4",
+"와서 예배하세",
+"arr. Himmel",
+"교회성가 2-11"
+],
+[
+"4/25",
+"부활절 5",
+"나는 예배자입니다",
+"",
+""
+],
+[
+"5/2",
+"어린이주일",
+"꽃들도",
+"",
+""
+],
+[
+"5/9",
+"어버이주일",
+"당신은 사랑받기 위해",
+"",
+"중앙성가 26 p.119"
+],
+[
+"5/16",
+"성령강림주일",
+"Come, Holy Ghost (Veni Creator)",
+"Antonio de Cabezón",
+"CPDL"
+],
+[
+"5/23",
+"삼위일체주일",
+"사도신경",
+"Ivan D. Genuchi",
+"교회성가 2-14"
+],
+[
+"5/30",
+"메모리얼 데이 주일",
+"존귀하신 구주",
+"W. A. Mozart",
+""
+],
+[
+"6/6",
+"성령강림 후",
+"영광의 왕",
+"Joseph M. Martin",
+"쉬운성가 (김은실 역)"
+],
+[
+"6/13",
+"성령강림 후",
+"기쁜 노래 부르자",
+"Cindy Berry",
+""
+],
+[
+"6/20",
+"아버지날",
+"주님과 같이",
+"Lenny Leblanc",
+"중앙성가 26"
+],
+[
+"6/27",
+"성령강림 후",
+"경배합니다",
+"",
+""
+],
+[
+"7/4",
+"맥추감사주일",
+"Now Thank We All Our God",
+"Johann Crüger",
+"CPDL"
+],
+[
+"7/11",
+"성령강림 후",
+"주는 포도나무",
+"조혜영",
+"중앙성가 26"
+],
+[
+"7/18",
+"성령강림 후",
+"하나님의 나팔소리",
+"arr. Mary McDonald",
+"중앙성가 26 p.29"
+],
+[
+"7/25",
+"성령강림 후",
+"나의 찬미",
+"Andraé Crouch",
+"중앙성가 26 p.79"
+],
+[
+"8/1",
+"성령강림 후",
+"주의 길로 인도하소서",
+"",
+"중앙성가 26 p.107"
+],
+[
+"8/8",
+"성령강림 후",
+"주님만",
+"이호준",
+"중앙성가 26 p.160"
+],
+[
+"8/15",
+"광복절 주일",
+"다 와서 찬양하라",
+"",
+""
+],
+[
+"8/22",
+"성령강림 후",
+"전능의 주님 인도하소서",
+"",
+"중앙성가 26 p.191"
+],
+[
+"8/29",
+"성령강림 후",
+"내 모든 삶의 행동 주 안에",
+"",
+"2부 합창"
+],
+[
+"9/5",
+"노동절 주일",
+"노아",
+"",
+""
+],
+[
+"9/12",
+"성령강림 후",
+"거룩한 성",
+"Stephen Adams",
+"교회성가 2-19"
+],
+[
+"9/19",
+"성령강림 후",
+"찬양하라",
+"Twila Paris",
+"쉬운성가 (김은실 역)"
+],
+[
+"9/26",
+"성령강림 후",
+"The Lord Bless You and Keep You",
+"Peter C. Lutkin",
+"CPDL"
+],
+[
+"10/3",
+"세계성찬주일",
+"Panis Angelicus (생명의 양식)",
+"César Franck",
+"CPDL"
+],
+[
+"10/10",
+"성령강림 후",
+"Jesu, Joy of Man's Desiring",
+"J. S. Bach",
+"CPDL"
+],
+[
+"10/17",
+"성령강림 후",
+"How Lovely Is Thy Dwelling Place",
+"Johannes Brahms",
+"CPDL"
+],
+[
+"10/24",
+"성령강림 후",
+"Thou Visitest the Earth",
+"Maurice Greene",
+"CPDL"
+],
+[
+"10/31",
+"종교개혁주일",
+"내 주는 강한 성이요 (A Mighty Fortress)",
+"Martin Luther · J. S. Bach",
+"CPDL"
+],
+[
+"11/7",
+"성령강림 후",
+"Thanks Be to God (엘리야)",
+"Felix Mendelssohn",
+"CPDL"
+],
+[
+"11/14",
+"성령강림 후",
+"주 안에 있는 나에게",
+"arr. 김주열",
+"와이즈 성가 6집"
+],
+[
+"11/21",
+"추수감사주일",
+"감사의 노래",
+"Mark Hayes",
+"쉬운성가 (김은실 역)"
+],
+[
+"11/28",
+"대림절 1",
+"O Come, O Come, Emmanuel",
+"",
+"CPDL"
+],
+[
+"12/5",
+"대림절 2",
+"Cradle Song",
+"",
+""
+],
+[
+"12/12",
+"대림절 3",
+"Come, Adore the Newborn King!",
+"",
+""
+],
+[
+"12/19",
+"대림절 4 · 성탄 콘서트 (예정)",
+"All Glory Be to God on High!",
+"",
+""
+],
+[
+"12/26",
+"성탄 후 주일",
+"O Holy Night",
+"Adolphe Adam",
+""
+]
+],
+"links": [
+[
+"날짜",
+"곡명",
+"S",
+"A",
+"T",
+"B",
+"전체(합창)",
+"악보 링크",
+"",
+"편곡확인"
+],
+[
+"1/3",
+"신의 영광",
+"",
+"",
+"",
+"",
+"https://www.youtube.com/watch?v=gazwkpG_hsI",
+"",
+"",
+"Y"
+],
+[
+"2/7",
+"주님 뜻대로 살기로 했네",
+"",
+"",
+"",
+"",
+"https://www.youtube.com/watch?v=Og7dwAdk6T8",
+"",
+"",
+""
+],
+[
+"2/28",
+"하늘의 아버지",
+"",
+"",
+"",
+"https://www.youtube.com/watch?v=ZdYCHFS928o",
+"전체파트 https://www.youtube.com/watch?v=mgLqSgLQjQ4",
+"",
+"",
+"Y"
+],
+[
+"3/7",
+"Even When He Is Silent",
+"S1 https://www.youtube.com/watch?v=VJSRCXU7lzA / S2 https://www.youtube.com/watch?v=Vm8FqQf_e38",
+"A1 https://www.youtube.com/watch?v=yYpkEaERG6g / A2 https://www.youtube.com/watch?v=pS97oXzMGw0",
+"T1 https://www.youtube.com/watch?v=dM73_qQpKNs",
+"",
+"재생목록 https://www.youtube.com/playlist?list=PLxHEk1PtkNk2WmYoiSHf4KKsX8fEJoIpj / 전파트 https://www.youtube.com/watch?v=mpRQY9tmD-o",
+"",
+"",
+""
+],
+[
+"3/14",
+"주의 기도",
+"https://youtu.be/km8rN1uaiDA",
+"https://youtu.be/Q0BUBF6S3i0",
+"https://youtu.be/y8BOaM5ius8",
+"https://youtu.be/3r6_-JQvsNQ",
+"합창 https://youtu.be/cVtLU7MuOU8 / 전체파트 https://youtu.be/uimMKWFZtpw / 반주 https://youtu.be/ztTwjDEG3Bo",
+"",
+"",
+""
+],
+[
+"3/21",
+"All Glory, Laud and Honor",
+"https://www.youtube.com/watch?v=CqD2PBjSRbA",
+"https://www.youtube.com/watch?v=jctmZEttjVg",
+"https://www.youtube.com/watch?v=Ct3xC3tp7I8",
+"https://www.youtube.com/watch?v=23hagkhEPb4",
+"https://www.youtube.com/watch?v=NQypzlIFI6o",
+"CPDL https://www.cpdl.org/wiki/index.php/All_glory,_laud_and_honour_(Melchior_Teschner)",
+"",
+"Y"
+],
+[
+"3/28",
+"할렐루야 (Messiah)",
+"https://www.youtube.com/watch?v=5TEHurtTmfM",
+"https://www.youtube.com/watch?v=wB0GjKpwX6c",
+"https://www.youtube.com/watch?v=Cls_oEvCp2U",
+"https://www.youtube.com/watch?v=JNfhCrUPRvU",
+"한국어 https://www.youtube.com/watch?v=7jgxRpQcxJ0",
+"CPDL https://www.cpdl.org/wiki/index.php/Hallelujah_(from_%27Messiah%27)_(George_Frideric_Handel)",
+"",
+""
+],
+[
+"5/16",
+"Come, Holy Ghost (Veni Creator)",
+"",
+"",
+"",
+"",
+"",
+"CPDL https://www.cpdl.org/wiki/index.php/Veni_Creator_Spiritus",
+"",
+""
+],
+[
+"5/30",
+"존귀하신 구주",
+"https://youtu.be/QNycgcLTAWA",
+"https://youtu.be/nJEPs2Tf5fc",
+"https://youtu.be/NNjRQ8BeuaU",
+"https://youtu.be/eJ4XCroapzs",
+"합창 https://youtu.be/PevHrOosT9g / 전체파트 https://youtu.be/iSNw9LdNk70 / 반주 https://youtu.be/YofJ-aly2U8",
+"",
+"",
+""
+],
+[
+"7/4",
+"Now Thank We All Our God",
+"",
+"",
+"",
+"",
+"",
+"CPDL https://www.cpdl.org/wiki/index.php/Now_thank_we_all_our_God_(Johann_Cr%C3%BCger)",
+"",
+""
+],
+[
+"9/26",
+"The Lord Bless You and Keep You",
+"https://www.youtube.com/watch?v=JIIXrvvgVsw",
+"https://www.youtube.com/watch?v=oEMgSXyJkP0",
+"https://www.youtube.com/watch?v=RQkFpNnwNwE",
+"https://www.youtube.com/watch?v=UQ8AIfTG8no",
+"https://www.youtube.com/watch?v=ReDRMOlMxFo",
+"PDF https://www.cpdl.org/wiki/images/d/d3/Ws-lutk-001.pdf / IMSLP https://imslp.org/wiki/The_Lord_Bless_You_and_Keep_You_(Lutkin,_Peter_Christian)",
+"",
+""
+],
+[
+"10/3",
+"Panis Angelicus (생명의 양식)",
+"솔로+합창 https://www.youtube.com/watch?v=3SQfuBvzvYc",
+"https://www.youtube.com/watch?v=aSXF-xz_qUY",
+"솔로+합창 https://www.youtube.com/watch?v=Wzp2i3661_k",
+"https://www.youtube.com/watch?v=DXLgOpBU25Q",
+"악보영상 https://www.youtube.com/watch?v=RUVixQQeBdI",
+"PDF https://www.cpdl.org/wiki/images/3/33/Ws-fra-pani.pdf",
+"",
+"Y"
+],
+[
+"10/10",
+"Jesu, Joy of Man's Desiring",
+"https://www.youtube.com/watch?v=-j_wQvgsvrs",
+"https://www.youtube.com/watch?v=GTkuXSSsOxw",
+"https://www.youtube.com/watch?v=Bun5sCFBy8s",
+"https://www.youtube.com/watch?v=Taj-73eTon0",
+"악보영상 https://www.youtube.com/watch?v=PXWVDSTEk0U",
+"PDF https://www.cpdl.org/wiki/images/2/23/JesuJoyEOSATB.pdf",
+"",
+"Y"
+],
+[
+"10/17",
+"How Lovely Is Thy Dwelling Place",
+"https://www.youtube.com/watch?v=6w_ipn27ZPs",
+"https://www.youtube.com/watch?v=9sP83A4apq4",
+"https://www.youtube.com/watch?v=ZccpF130HHA",
+"https://www.youtube.com/watch?v=TwJP5oPQotg",
+"",
+"영어 PDF https://www1.cpdl.org/wiki/images/3/3e/HowLovely.pdf / 독일어 PDF https://www.cpdl.org/wiki/images/e/e0/JB45-4_Wie_lieblich_sind.pdf",
+"",
+"Y"
+],
+[
+"10/24",
+"Thou Visitest the Earth",
+"https://www.youtube.com/watch?v=OFrJ9XT6Dnw",
+"https://www.youtube.com/watch?v=xGbZw_2LWvo",
+"https://www.youtube.com/watch?v=2HrVtVFwClI",
+"https://www.youtube.com/watch?v=WXml76va2Q8",
+"",
+"PDF https://www.cpdl.org/wiki/images/5/55/Thou_visitest_the_earth.pdf",
+"",
+"Y"
+],
+[
+"10/31",
+"내 주는 강한 성이요 (A Mighty Fortress)",
+"https://www.youtube.com/watch?v=lNBXEwSHp_8",
+"https://youtu.be/HXbot9UHvFw",
+"https://www.youtube.com/watch?v=g9-Fsm66FB8",
+"https://www.youtube.com/watch?v=4MituFMuSjM",
+"https://www.youtube.com/watch?v=6N5qZaHIB5M",
+"CPDL https://www.cpdl.org/wiki/index.php/Ein_feste_Burg_ist_unser_Gott,_BWV_303_(Johann_Sebastian_Bach)",
+"",
+"Y"
+],
+[
+"11/7",
+"Thanks Be to God (엘리야)",
+"https://www.youtube.com/watch?v=C1b1OcyhDuQ",
+"https://www.youtube.com/watch?v=5DO2CW868O8",
+"https://www.youtube.com/watch?v=aVLIBo1FQow",
+"https://www.youtube.com/watch?v=FEuZNLAceZY",
+"재생목록 https://www.youtube.com/playlist?list=PL9SD3GZ81VdgUEFNZZ02GhNEza1epyNC-",
+"PDF https://www.cpdl.org/wiki/images/9/9b/Thanks_be_to_God.pdf",
+"",
+""
+],
+[
+"11/28",
+"O Come, O Come, Emmanuel",
+"https://www.youtube.com/watch?v=IZ2ccIuZo1c",
+"https://www.youtube.com/watch?v=9tXwJDg0J2s",
+"https://www.youtube.com/watch?v=FHaZdtBl_cI",
+"https://www.youtube.com/watch?v=HJcPAowMI0o",
+"https://www.youtube.com/watch?v=12yFxj2nB9M",
+"PDF https://www.cpdl.org/wiki/images/2/23/O_Come,_O_Come_Emmanuel_SATB_v9.pdf",
+"",
+"Y"
+]
+]
+}
