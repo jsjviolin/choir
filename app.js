@@ -127,13 +127,21 @@ load().then(({songs,src})=>{
   
   }
 // 입구: 비밀번호 확인 후 내용 표시
-async function enter(pw){try{await decrypt(await (await fetch("scores/check.bin",{cache:"no-store"})).arrayBuffer(),pw);return true}catch(e){return false}}
+let CHECK=null;
+// 결과: "ok" | "bad"(비밀번호 틀림) | "net"(파일을 못 불러옴)
+async function enter(pw){
+  if(!CHECK){try{const j=await (await fetch("scores/check.json",{cache:"no-store"})).json();CHECK=Uint8Array.from(atob(j.d),c=>c.charCodeAt(0))}catch(e){return "net"}}
+  try{await decrypt(CHECK,pw);return "ok"}catch(e){return "bad"}
+}
 const show=()=>{for(const id of ["main","foot"])document.getElementById(id).hidden=false;document.getElementById("gate").hidden=true;start()};
 (async()=>{
-  if(store.get()&&await enter(store.get())) return show();
-  store.set("");const g=document.getElementById("gate");g.hidden=false;
-  document.getElementById("gform").onsubmit=async ev=>{ev.preventDefault();const pw=document.getElementById("gpw").value;
-    if(await enter(pw)){store.set(pw);show()}else{document.getElementById("gmsg").hidden=false;document.getElementById("gpw").select()}};
+  const saved=store.get();
+  if(saved){const r=await enter(saved);if(r==="ok")return show();if(r==="bad")store.set("")}
+  document.getElementById("gate").hidden=false;
+  const msg=document.getElementById("gmsg"),inp=document.getElementById("gpw");
+  document.getElementById("gform").onsubmit=async ev=>{ev.preventDefault();const r=await enter(inp.value);
+    if(r==="ok"){store.set(inp.value);show();return}
+    msg.textContent=r==="net"?"연결이 잠시 안 됩니다. 잠시 후 다시 시도해 주세요.":"비밀번호가 맞지 않습니다.";msg.hidden=false;inp.select()};
 })();
 const sz=document.getElementById("size");
 const setBig=on=>{document.documentElement.classList.toggle("big",on);sz.setAttribute("aria-pressed",on);sz.textContent=on?"글씨 보통":"글씨 크게";try{localStorage.setItem("big",on?"1":"")}catch(e){}};
