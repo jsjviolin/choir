@@ -2,57 +2,57 @@
  "1/10": [
   {
    "label": "악보 보기 (6쪽)",
-   "file": "scores/28ffbda49af6.bin",
-   "type": "application/pdf"
+   "file": "scores/2df99a010ba7.bin",
+   "type": "pages"
   }
  ],
  "1/17": [
   {
    "label": "악보 보기 (12쪽)",
-   "file": "scores/4a84aee01f6b.bin",
-   "type": "application/pdf"
+   "file": "scores/3710d57ca83b.bin",
+   "type": "pages"
   }
  ],
  "1/24": [
   {
    "label": "악보 보기 (5쪽)",
-   "file": "scores/c2f452221758.bin",
-   "type": "application/pdf"
+   "file": "scores/b853b235b4f3.bin",
+   "type": "pages"
   }
  ],
  "1/31": [
   {
    "label": "악보 보기 (8쪽)",
-   "file": "scores/7b127b9f0370.bin",
-   "type": "application/pdf"
+   "file": "scores/cfefae7a66f7.bin",
+   "type": "pages"
   }
  ],
  "2/7": [
   {
    "label": "악보 보기 (10쪽)",
-   "file": "scores/526f765aa974.bin",
-   "type": "application/pdf"
+   "file": "scores/1a97026abbe9.bin",
+   "type": "pages"
   }
  ],
  "2/14": [
   {
    "label": "악보 보기 (6쪽)",
-   "file": "scores/f9d84025b3e8.bin",
-   "type": "application/pdf"
+   "file": "scores/801362f80f6c.bin",
+   "type": "pages"
   }
  ],
  "11/14": [
   {
    "label": "악보 보기 (12쪽)",
-   "file": "scores/4a84aee01f6b.bin",
-   "type": "application/pdf"
+   "file": "scores/3710d57ca83b.bin",
+   "type": "pages"
   }
  ],
  "6/6": [
   {
    "label": "악보 보기 (8쪽)",
-   "file": "scores/7b127b9f0370.bin",
-   "type": "application/pdf"
+   "file": "scores/cfefae7a66f7.bin",
+   "type": "pages"
   }
  ]
 }

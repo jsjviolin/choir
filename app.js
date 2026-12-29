@@ -93,6 +93,14 @@ async function openScore(b){
   const buf=(async()=>(await fetch(e.file)).arrayBuffer())();
   const tryPw=async pw=>{
     try{const plain=await decrypt(await buf,pw);store.set(pw);
+      if(e.type==="pages"){
+        const u8=new Uint8Array(plain),hl=new DataView(plain).getUint32(0);
+        const meta=JSON.parse(new TextDecoder().decode(u8.subarray(4,4+hl)));let o=4+hl;
+        const imgs=meta.pages.map((n,i)=>{const url=URL.createObjectURL(new Blob([u8.subarray(o,o+n)],{type:"image/jpeg"}));o+=n;
+          return `<figure class="pg"><img src="${url}" alt="${i+1}쪽" loading="lazy"><figcaption>${i+1} / ${meta.pages.length}쪽</figcaption></figure>`}).join("");
+        box.innerHTML=`<p class="book mute">손가락 두 개로 벌리면 크게 볼 수 있습니다. 사진을 길게 누르면 저장됩니다.</p><div class="pages">${imgs}</div><button class="btn" type="button" data-close>악보 닫기</button>`;
+        box.querySelector("[data-close]").onclick=()=>{box.remove();b.scrollIntoView({block:"center"})};
+        return true}
       const url=URL.createObjectURL(new Blob([plain],{type:e.type||"application/pdf"}));
       box.innerHTML=`<a class="btn go" href="${url}" target="_blank" rel="noopener">${esc(e.label||"악보")} 열기<small>눌러서 보기 · 저장</small></a>`;
       return true}catch(err){return false}};
