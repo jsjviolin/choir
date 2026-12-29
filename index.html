@@ -67,7 +67,14 @@ footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--line);colo
   <button id="size" type="button" aria-pressed="false">글씨 크게</button>
 </div></header>
 
-<main class="wrap">
+<section id="gate" class="wrap" hidden>
+  <h2>대원 전용 페이지<span class="en">Choir members only</span></h2>
+  <form class="card" id="gform">
+    <p style="margin:0">찬양대에서 받은 비밀번호를 넣어 주세요. 한 번 넣으면 이 폰에서는 다시 묻지 않습니다.</p>
+    <div class="lock"><input id="gpw" type="password" inputmode="numeric" autocomplete="off" aria-label="대원 비밀번호" placeholder="비밀번호"><button class="btn go" type="submit">들어가기</button><p class="msg" id="gmsg" hidden>비밀번호가 맞지 않습니다.</p></div>
+  </form>
+</section>
+<main class="wrap" id="main" hidden>
   <h2>이번 주일 찬양<span class="en">This Sunday</span></h2>
   <div id="now"></div>
 
@@ -76,10 +83,10 @@ footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--line);colo
   <div id="list"></div>
 </main>
 
-<footer><div class="wrap">
+<footer id="foot" hidden><div class="wrap">
   <p>연습 영상은 유튜브 링크입니다. 우리 악보와 편곡이 다를 수 있으니 악보를 기준으로 연습해 주세요.<br>Practice videos link to YouTube; follow our score where they differ.</p>
   <p id="upd"></p>
-  <p><button id="logout" class="chip" type="button" hidden>이 기기에서 악보 비밀번호 지우기</button></p>
+  <p><button id="logout" class="chip" type="button">이 기기에서 나가기 (비밀번호 지우기)</button></p>
 </div></footer>
 
 <script src="app.js"></script>

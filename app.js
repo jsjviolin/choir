@@ -82,7 +82,7 @@ async function decrypt(buf,pw){
   const key=await crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:310000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["decrypt"]);
   return crypto.subtle.decrypt({name:"AES-GCM",iv},key,data);
 }
-const lo=document.getElementById("logout");lo.hidden=!store.get();lo.onclick=()=>{store.set("");lo.hidden=true};
+const lo=document.getElementById("logout");lo.onclick=()=>{store.set("");location.reload()};
 let SONGS=[];
 async function openScore(b){
   const s=SONGS.find(x=>x.date===b.dataset.enc), e=s.enc[+b.dataset.i];
@@ -90,7 +90,7 @@ async function openScore(b){
   const box=document.createElement("div");box.className="lock";b.parentElement.after(box);
   const buf=(async()=>(await fetch(e.file)).arrayBuffer())();
   const tryPw=async pw=>{
-    try{const plain=await decrypt(await buf,pw);store.set(pw);lo.hidden=false;
+    try{const plain=await decrypt(await buf,pw);store.set(pw);
       const url=URL.createObjectURL(new Blob([plain],{type:e.type||"application/pdf"}));
       box.innerHTML=`<a class="btn go" href="${url}" target="_blank" rel="noopener">${esc(e.label||"악보")} 열기<small>눌러서 보기 · 저장</small></a>`;
       return true}catch(err){return false}};
@@ -103,25 +103,36 @@ async function openScore(b){
 }
 document.addEventListener("click",e=>{const b=e.target.closest("[data-enc]");if(b)openScore(b)});
 
+async function start(){
 load().then(({songs,src})=>{
-  SONGS=songs;
-  const today=new Date();today.setHours(0,0,0,0);
-  const next=songs.find(s=>s.when>=today)||songs[songs.length-1];
-  document.getElementById("now").innerHTML=`<article class="card now">${head(next)}${body(next)}</article>`;
-  const months=[...new Set(songs.map(s=>s.when.getMonth()+1))];
-  let cur=next.when.getMonth()+1;
-  const mEl=document.getElementById("months");
-  mEl.innerHTML=`<button class="chip" type="button" data-m="0">전체</button>`+months.map(m=>`<button class="chip" type="button" data-m="${m}">${m}월</button>`).join("");
-  const draw=()=>{
-    mEl.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===cur));
-    document.getElementById("list").innerHTML=songs.filter(s=>!cur||s.when.getMonth()+1===cur).map(s=>
-      `<details class="card${s.when<today?" past":""}"><summary><span class="t">${head(s)}</span></summary>${body(s)}</details>`).join("");
-  };
-  mEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cur=+b.dataset.m;draw()}});
-  draw();
-  document.getElementById("upd").textContent=src==="시트"?"구글 시트에서 불러옴":"예비 자료로 표시 중";
-}).catch(()=>{document.getElementById("now").innerHTML=`<p class="card">곡 목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p>`});
-
+    SONGS=songs;
+    const today=new Date();today.setHours(0,0,0,0);
+    const next=songs.find(s=>s.when>=today)||songs[songs.length-1];
+    document.getElementById("now").innerHTML=`<article class="card now">${head(next)}${body(next)}</article>`;
+    const months=[...new Set(songs.map(s=>s.when.getMonth()+1))];
+    let cur=next.when.getMonth()+1;
+    const mEl=document.getElementById("months");
+    mEl.innerHTML=`<button class="chip" type="button" data-m="0">전체</button>`+months.map(m=>`<button class="chip" type="button" data-m="${m}">${m}월</button>`).join("");
+    const draw=()=>{
+      mEl.querySelectorAll(".chip").forEach(b=>b.setAttribute("aria-pressed",+b.dataset.m===cur));
+      document.getElementById("list").innerHTML=songs.filter(s=>!cur||s.when.getMonth()+1===cur).map(s=>
+        `<details class="card${s.when<today?" past":""}"><summary><span class="t">${head(s)}</span></summary>${body(s)}</details>`).join("");
+    };
+    mEl.addEventListener("click",e=>{const b=e.target.closest(".chip");if(b){cur=+b.dataset.m;draw()}});
+    draw();
+    document.getElementById("upd").textContent=src==="시트"?"구글 시트에서 불러옴":"예비 자료로 표시 중";
+  }).catch(()=>{document.getElementById("now").innerHTML=`<p class="card">곡 목록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</p>`});
+  
+  }
+// 입구: 비밀번호 확인 후 내용 표시
+async function enter(pw){try{await decrypt(await (await fetch("scores/check.bin",{cache:"no-store"})).arrayBuffer(),pw);return true}catch(e){return false}}
+const show=()=>{for(const id of ["main","foot"])document.getElementById(id).hidden=false;document.getElementById("gate").hidden=true;start()};
+(async()=>{
+  if(store.get()&&await enter(store.get())) return show();
+  store.set("");const g=document.getElementById("gate");g.hidden=false;
+  document.getElementById("gform").onsubmit=async ev=>{ev.preventDefault();const pw=document.getElementById("gpw").value;
+    if(await enter(pw)){store.set(pw);show()}else{document.getElementById("gmsg").hidden=false;document.getElementById("gpw").select()}};
+})();
 const sz=document.getElementById("size");
 const setBig=on=>{document.documentElement.classList.toggle("big",on);sz.setAttribute("aria-pressed",on);sz.textContent=on?"글씨 보통":"글씨 크게";try{localStorage.setItem("big",on?"1":"")}catch(e){}};
 sz.onclick=()=>setBig(!document.documentElement.classList.contains("big"));
