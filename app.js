@@ -102,7 +102,8 @@ async function openScore(b){
         box.querySelector("[data-close]").onclick=()=>{box.remove();b.scrollIntoView({block:"center"})};
         return true}
       const url=URL.createObjectURL(new Blob([plain],{type:e.type||"application/pdf"}));
-      box.innerHTML=`<a class="btn go" href="${url}" target="_blank" rel="noopener">${esc(e.label||"악보")} 열기<small>눌러서 보기 · 저장</small></a>`;
+      const fname=(e.label||"악보").replace(/\s*\(.*\)$/,"")+".pdf";
+      box.innerHTML=`<a class="btn go" href="${url}" target="_blank" rel="noopener">PDF 열기<small>${esc(e.label||"악보")}</small></a><a class="btn" href="${url}" download="${esc(fname)}">내려받기<small>휴대폰·컴퓨터에 저장</small></a>`;
       return true}catch(err){return false}};
   const saved=store.get();
   if(saved){box.innerHTML=`<p class="book mute">여는 중…</p>`;if(await tryPw(saved))return;store.set("")}
