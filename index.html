@@ -23,7 +23,7 @@ h1 small{display:block;font:600 .62em/1.3 "Cormorant Garamond",serif;letter-spac
 .by{display:flex;flex-wrap:wrap;column-gap:.9em;margin:6px 0 0;color:var(--mute);font-size:.82em}
 #size{flex:none;font:inherit;font-size:.8em;font-weight:500;padding:10px 14px;border:1.5px solid var(--ink);border-radius:12px;background:var(--paper);color:var(--ink);cursor:pointer;min-height:48px}
 h2{font:700 1.15em/1.3 "Noto Serif KR",serif;margin:34px 0 12px}
-h2 .en{white-space:nowrap;display:inline-block;font:600 .72em "Cormorant Garamond",serif;color:var(--mute);margin-left:8px;letter-spacing:.03em}
+h2 .en{white-space:nowrap;display:inline-block;font:600 .72em "Cormorant Garamond",serif;color:var(--mute);letter-spacing:.03em}
 .card{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 14px}
 .card.now{border:2px solid var(--berry);box-shadow:0 6px 20px rgba(169,46,43,.08)}
 .date{font-weight:700;color:var(--berry);font-size:.92em}
@@ -71,17 +71,17 @@ footer{margin:40px 0 0;padding:24px 0 40px;border-top:1px solid var(--line);colo
 </div></header>
 
 <section id="gate" class="wrap" hidden>
-  <h2>대원 전용 페이지<span class="en">Choir members only</span></h2>
+  <h2>대원 전용 페이지 <span class="en">Choir members only</span></h2>
   <form class="card" id="gform">
     <p style="margin:0">찬양대에서 받은 비밀번호를 넣어 주세요. 한 번 넣으면 이 폰에서는 다시 묻지 않습니다.</p>
     <div class="lock"><input id="gpw" type="password" inputmode="numeric" autocomplete="off" aria-label="대원 비밀번호" placeholder="비밀번호"><button class="btn go" type="submit">들어가기</button><p class="msg" id="gmsg" hidden>비밀번호가 맞지 않습니다.</p></div>
   </form>
 </section>
 <main class="wrap" id="main" hidden>
-  <h2>이번 주일 찬양<span class="en">This Sunday</span></h2>
+  <h2>이번 주일 찬양 <span class="en">This Sunday</span></h2>
   <div id="now"></div>
 
-  <h2>2027 합창곡<span class="en">2027 Anthems</span></h2>
+  <h2>2027 합창곡 <span class="en">2027 Anthems</span></h2>
   <div class="chips" id="months" role="group" aria-label="월 선택"></div>
   <div id="list"></div>
 </main>
